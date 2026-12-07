@@ -9,7 +9,6 @@
   color: #fff;
 }
 
-/* ช่องค้นหา */
 .dl-search {
   position: relative;
   box-sizing: border-box;
@@ -40,7 +39,6 @@
   opacity: .7;
 }
 
-/* การ์ดหลัก */
 .dl-card {
   box-sizing: border-box;
   max-width: 560px;
@@ -54,7 +52,6 @@
   box-shadow: 0 10px 40px rgba(0, 0, 0, .35);
 }
 
-/* หัวการ์ด */
 .dl-header {
   position: relative;
   height: 30px;
@@ -83,7 +80,6 @@
   opacity: .75;
 }
 
-/* ป้ายโซน */
 .dl-zone-wrap {
   text-align: right;
   margin: 0 0 16px;
@@ -100,7 +96,6 @@
   opacity: .85;
 }
 
-/* ข้อความ */
 .dl-text {
   font-size: 14px;
   font-weight: 500;
@@ -119,7 +114,6 @@
   opacity: .88;
 }
 
-/* รูปภาพ */
 .dl-photo {
   display: block;
   width: 100%;
@@ -128,7 +122,6 @@
   margin: 0 0 18px;
 }
 
-/* หัวข้อ */
 .dl-title {
   font-family: Georgia, 'Times New Roman', serif;
   font-size: 30px;
@@ -137,7 +130,6 @@
   padding: 0;
 }
 
-/* แถบตกแต่งล่างสุด */
 .dl-bar {
   width: 90px;
   height: 4px;
