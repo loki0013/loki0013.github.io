@@ -1,0 +1,139 @@
+@import url('https://fonts.googleapis.com/css2?family=Athiti:wght@300;400;500;600&display=swap');
+
+.dl-page {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 40px 7%;
+  background: #222 url('https://cdn.imgchest.com/files/be9d6ddec562.png') center/cover no-repeat fixed;
+  font-family: 'Athiti', Tahoma, Arial, sans-serif;
+  color: #fff;
+}
+
+.dl-search {
+  position: relative;
+  box-sizing: border-box;
+  max-width: 380px;
+  height: 36px;
+  margin: 0 auto 16px;
+  padding: 0 44px 0 18px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, .12);
+  border: 1px solid rgba(255, 255, 255, .2);
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+  font-size: 13px;
+  line-height: 34px;
+  opacity: .85;
+}
+
+.dl-search-placeholder {
+  opacity: .5;
+}
+
+.dl-search-icon {
+  position: absolute;
+  right: 16px;
+  top: 0;
+  font-size: 14px;
+  line-height: 34px;
+  opacity: .7;
+}
+
+.dl-card {
+  box-sizing: border-box;
+  max-width: 560px;
+  margin: 0 auto;
+  padding: 24px;
+  border-radius: 30px;
+  background: rgba(255, 255, 255, .14);
+  border: 1px solid rgba(255, 255, 255, .25);
+  -webkit-backdrop-filter: blur(18px);
+  backdrop-filter: blur(18px);
+  box-shadow: 0 10px 40px rgba(0, 0, 0, .35);
+}
+
+.dl-header {
+  position: relative;
+  height: 30px;
+  margin: 0 0 12px;
+}
+
+.dl-back {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 30px;
+  height: 30px;
+  line-height: 27px;
+  text-align: center;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, .15);
+  font-size: 22px;
+  opacity: .8;
+}
+
+.dl-room {
+  text-align: center;
+  font-size: 13px;
+  line-height: 30px;
+  letter-spacing: 1px;
+  opacity: .75;
+}
+
+.dl-zone-wrap {
+  text-align: right;
+  margin: 0 0 16px;
+}
+
+.dl-zone {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, .15);
+  font-size: 11px;
+  line-height: 14px;
+  letter-spacing: .5px;
+  opacity: .85;
+}
+
+.dl-text {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 26px;
+  padding: 0;
+  white-space: normal;
+}
+
+.dl-intro {
+  margin: 0 0 16px;
+  opacity: .9;
+}
+
+.dl-body {
+  margin: 26px 0 0;
+  opacity: .88;
+}
+
+.dl-photo {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 18px;
+  margin: 0 0 18px;
+}
+
+.dl-title {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 30px;
+  line-height: 30px;
+  margin: 0;
+  padding: 0;
+}
+
+.dl-bar {
+  width: 90px;
+  height: 4px;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, .55);
+  margin: 26px auto 0;
+}
